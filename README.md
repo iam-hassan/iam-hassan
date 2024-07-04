@@ -100,6 +100,12 @@ Alongside my own projects, I also keep **80 standalone repositories** imported f
 
 ![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=iam-hassan&hide_border=true&area=true&theme=github-compact)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iam-hassan/iam-hassan/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iam-hassan/iam-hassan/output/github-contribution-grid-snake.svg">
+  <img alt="Snake animation eating through Muhammad Hassan's contribution graph" src="https://raw.githubusercontent.com/iam-hassan/iam-hassan/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
 </div>
 
 ## Let's connect
