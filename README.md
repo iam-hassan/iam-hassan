@@ -8,10 +8,10 @@
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hassancreates.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://hassancreates.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-hassan.uozair2022@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassan.uozair2022@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-iam--hassan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iam-hassan)
-[![Open to work](https://img.shields.io/badge/Status-Open%20to%20opportunities-10B981?style=for-the-badge)](mailto:hassan.uozair2022@gmail.com?subject=Opportunity%20for%20Muhammad%20Hassan)
+[![Portfolio: hassancreates.vercel.app](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/badge-portfolio.svg)](https://hassancreates.vercel.app/)
+[![Email: hassan.uozair2022@gmail.com](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/badge-email.svg)](mailto:hassan.uozair2022@gmail.com)
+[![GitHub: iam-hassan](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/badge-github.svg)](https://github.com/iam-hassan)
+[![Status: open to opportunities](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/badge-status.svg)](mailto:hassan.uozair2022@gmail.com?subject=Opportunity%20for%20Muhammad%20Hassan)
 
 </div>
 
@@ -110,9 +110,11 @@ Alongside my own projects, my GitHub also hosts **80 standalone repositories** a
   <img alt="Top languages by commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iam-hassan&amp;theme=github_dark" width="49%">
 </picture>
 
-![GitHub streak](https://streak-stats.demolab.com?user=iam-hassan&hide_border=true&theme=transparent)
-
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=iam-hassan&hide_border=true&area=true&theme=github-compact)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=iam-hassan&amp;hide_border=true&amp;area=true&amp;theme=github-compact">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=iam-hassan&amp;hide_border=true&amp;area=true&amp;theme=github">
+  <img alt="Muhammad Hassan's contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=iam-hassan&amp;hide_border=true&amp;area=true&amp;theme=github-compact" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iam-hassan/iam-hassan/output/github-contribution-grid-snake-dark.svg">
