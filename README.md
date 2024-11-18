@@ -93,8 +93,22 @@ Alongside my own projects, my GitHub also hosts **80 standalone repositories** a
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=iam-hassan&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=transparent)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iam-hassan&layout=compact&langs_count=8&hide_border=true&theme=transparent)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iam-hassan&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iam-hassan&amp;theme=github">
+  <img alt="GitHub profile summary for iam-hassan" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iam-hassan&amp;theme=github_dark" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iam-hassan&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iam-hassan&amp;theme=github">
+  <img alt="Top languages by repository" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iam-hassan&amp;theme=github_dark" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iam-hassan&amp;theme=github_dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iam-hassan&amp;theme=github">
+  <img alt="Top languages by commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=iam-hassan&amp;theme=github_dark" width="49%">
+</picture>
 
 ![GitHub streak](https://streak-stats.demolab.com?user=iam-hassan&hide_border=true&theme=transparent)
 
