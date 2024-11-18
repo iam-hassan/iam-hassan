@@ -74,13 +74,13 @@ Most of what I build sits where a clean product meets a hard technical problem: 
 ![Vercel](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-vercel.svg)
 ![Git](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-git.svg)
 
-## More projects
+## Reference repositories (not my original work)
 
-Alongside my own projects, my GitHub also hosts **80 standalone repositories** across AI, full-stack, backend, Python, UI, and DevOps topics.
+Alongside my own projects, my GitHub also hosts **80 reference repositories** cloned from public open-source projects across AI, full-stack, backend, Python, UI, and DevOps topics for learning and experimentation. **These repositories were not authored by me** — all credit belongs to their original upstream authors and maintainers. The examples below are third-party projects:
 
 [**Browse all repositories →**](https://github.com/iam-hassan?tab=repositories)
 
-| Category | Count | Examples |
+| Category | Count | Examples (upstream projects) |
 | --- | ---: | --- |
 | AI & LLM applications | 16 | `chatbot-template`, `knowledge-agent-template`, `example-rag-app` |
 | Full-stack & SaaS | 19 | `saas-starter-kit`, `nextjs-notion-starter-kit`, `Next-JS-Landing-Page-Starter-Template` |
@@ -90,6 +90,8 @@ Alongside my own projects, my GitHub also hosts **80 standalone repositories** a
 | DevOps & delivery | 7 | `flame`, `ssh-action`, `action-gh-release` |
 
 ## GitHub activity
+
+> Note: activity stats below include my reference repositories imported from other authors, in addition to my own projects.
 
 <div align="center">
 
