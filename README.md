@@ -43,36 +43,36 @@ Most of what I build sits where a clean product meets a hard technical problem: 
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![React](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-react.svg)
+![Next.js](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-nextjs.svg)
+![TypeScript](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-typescript.svg)
+![JavaScript](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-javascript.svg)
+![Tailwind CSS](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-tailwindcss.svg)
+![Three.js](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-threejs.svg)
 
 **Backend & data**
 
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Node.js](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-nodejs.svg)
+![Express](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-express.svg)
+![FastAPI](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-fastapi.svg)
+![Python](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-python.svg)
+![Flask](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-flask.svg)
+![PostgreSQL](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-postgresql.svg)
+![Supabase](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-supabase.svg)
+![MongoDB](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-mongodb.svg)
+![Redis](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-redis.svg)
+![Firebase](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-firebase.svg)
 
 **AI, Web3 & tooling**
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![OpenAI](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-openai.svg)
+![Hugging Face](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-huggingface.svg)
+![Ethereum](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-ethereum.svg)
+![Solidity](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-solidity.svg)
+![Docker](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-docker.svg)
+![GitHub Actions](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-githubactions.svg)
+![Vercel](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-vercel.svg)
+![Git](https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/tech-git.svg)
 
 ## More projects
 
