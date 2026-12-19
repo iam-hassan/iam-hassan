@@ -74,7 +74,7 @@ Most of what I build sits where a clean product meets a hard technical problem: 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Open-source projects
+## More projects
 
 Alongside my own projects, my GitHub also hosts **80 standalone repositories** across AI, full-stack, backend, Python, UI, and DevOps topics.
 
