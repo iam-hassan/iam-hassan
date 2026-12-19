@@ -74,11 +74,11 @@ Most of what I build sits where a clean product meets a hard technical problem: 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Curated open-source toolkit
+## Open-source toolkit
 
-Alongside my own projects, I keep a curated set of **80 standalone repositories** imported from different authors: AI starters, full-stack foundations, backend services, Python utilities, UI libraries, and DevOps tooling. Every import preserves the original commit history, license, and credit, with a short attribution note at the top of its README.
+Alongside my own projects, I also keep **80 standalone repositories** imported from different authors: AI starters, full-stack foundations, backend services, Python utilities, UI libraries, and DevOps tooling. Every import preserves the original commit history, license, and credit, with a short attribution note at the top of its README.
 
-[**Browse the full curated toolkit →**](https://github.com/iam-hassan/iam-hassan/blob/main/CURATED.md)
+[**Browse all repositories →**](https://github.com/iam-hassan?tab=repositories)
 
 | Category | Count | Examples |
 | --- | ---: | --- |
@@ -113,6 +113,6 @@ I'm currently **open to opportunities** — full-time roles, contract work, and 
 
 <div align="center">
 
-**Thanks for stopping by — feel free to explore the pinned projects or the [curated toolkit](https://github.com/iam-hassan/iam-hassan/blob/main/CURATED.md).**
+**Thanks for stopping by — feel free to explore the pinned projects or browse the rest of my repositories.**
 
 </div>
