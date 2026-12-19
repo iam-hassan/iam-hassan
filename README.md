@@ -1,0 +1,118 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/banner-light.svg">
+  <img src="https://raw.githubusercontent.com/iam-hassan/iam-hassan/main/assets/banner-dark.svg" alt="Muhammad Hassan — Full Stack Developer. React, Next.js, TypeScript, AI-powered products. Open to opportunities, Lahore, Pakistan." width="100%">
+</picture>
+
+<br>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-hassancreates.vercel.app-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white)](https://hassancreates.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-hassan.uozair2022@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassan.uozair2022@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-iam--hassan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iam-hassan)
+[![Open to work](https://img.shields.io/badge/Status-Open%20to%20opportunities-10B981?style=for-the-badge)](mailto:hassan.uozair2022@gmail.com?subject=Opportunity%20for%20Muhammad%20Hassan)
+
+</div>
+
+## Hi, I'm Muhammad Hassan
+
+I'm a **Full Stack Developer** from **Lahore, Pakistan**, building AI-powered web apps with **React, Next.js, and TypeScript**. I like the whole path of a product: the interface people touch, the API and data behind it, and the AI features that make it genuinely useful instead of just demo-worthy.
+
+Most of what I build sits where a clean product meets a hard technical problem: multi-LLM consensus on-chain, a VS Code distribution with an agent panel compiled into the workbench, gesture-controlled 3D theater in the browser, and exam prep that adapts to how you actually answer.
+
+- 🔭 Currently building AI agents, study tools, and developer utilities
+- 🧠 Working across Next.js App Router, Express/FastAPI, Postgres/Supabase, and LLM orchestration
+- 🌱 Exploring retrieval evaluation, multi-agent systems, and Web3 integrations
+- 💬 Ask me about React architecture, TypeScript APIs, or shipping AI features to production
+- 🤝 **Open to opportunities** — full-time roles, contracts, and interesting collaborations
+- 📍 Lahore, Pakistan · 🌐 [hassancreates.vercel.app](https://hassancreates.vercel.app/)
+
+## Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[CodeMind](https://github.com/iam-hassan/CodeMind)** | VS Code/VSCodium distribution with a Claude Code agent panel compiled into the workbench, plus a persistent Project Brain backed by PostgreSQL/pgvector, Neo4j, and Redis. | Electron · TypeScript · Claude Agent SDK |
+| **[LLM-Consensus](https://github.com/iam-hassan/LLM-Consensus)** | Seven LLM agents deliberate through PBFT-inspired consensus, compare reasoning to catch hallucinations, and record final answers on Ethereum. | Next.js 15 · Express · Solidity · Supabase |
+| **[exam-arena-ai](https://github.com/iam-hassan/exam-arena-ai)** | AI study platform that turns notes into MCQs, viva questions, flashcards, and mock exams, with Exam Boss battles, multiplayer duels, and an adaptive companion. [Live demo](https://exam-arena-ai.vercel.app) | Next.js 16 · TypeScript · Supabase · Tailwind |
+| **[puppetshow](https://github.com/iam-hassan/puppetshow)** | AI Virtual Puppet Theater: control a 3D puppet with hand and face tracking while an AI director runs lighting, sound, and a full story arc. [Live demo](https://puppet-show.vercel.app) | Next.js 16 · React 19 · Three.js · MediaPipe |
+| **[PetConnect](https://github.com/iam-hassan/PetConnect)** | Social network for pet owners with profiles, posts, messaging, and an AI pet-care assistant that answers breed, training, and health questions. | React · Redux Toolkit · Express · MongoDB |
+| **[testwebcloner](https://github.com/iam-hassan/testwebcloner)** | AI website cloning template: point an agent at a URL and it extracts design tokens, specs every section, and rebuilds the page in Next.js. | Next.js 16 · React 19 · Tailwind 4 · shadcn/ui |
+
+## Tech stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+
+**Backend & data**
+
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+**AI, Web3 & tooling**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Curated open-source toolkit
+
+Alongside my own projects, I keep a curated set of **80 standalone repositories** imported from different authors: AI starters, full-stack foundations, backend services, Python utilities, UI libraries, and DevOps tooling. Every import preserves the original commit history, license, and credit, with a short attribution note at the top of its README.
+
+[**Browse the full curated toolkit →**](https://github.com/iam-hassan/iam-hassan/blob/main/CURATED.md)
+
+| Category | Count | Examples |
+| --- | ---: | --- |
+| AI & LLM applications | 16 | `chatbot-template`, `knowledge-agent-template`, `example-rag-app` |
+| Full-stack & SaaS | 19 | `saas-starter-kit`, `nextjs-notion-starter-kit`, `Next-JS-Landing-Page-Starter-Template` |
+| Backend & APIs | 14 | `FastAPI-template`, `express-typescript`, `node-telegram-bot-api` |
+| Python & automation | 12 | `sqlite-utils`, `autoscraper`, `gTTS` |
+| UI, frontend & CS | 12 | `neobrutalism-components`, `free-nextjs-admin-dashboard`, `computer-science-in-javascript` |
+| DevOps & delivery | 7 | `flame`, `ssh-action`, `action-gh-release` |
+
+## GitHub activity
+
+<div align="center">
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=iam-hassan&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=transparent)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=iam-hassan&layout=compact&langs_count=8&hide_border=true&theme=transparent)
+
+![GitHub streak](https://streak-stats.demolab.com?user=iam-hassan&hide_border=true&theme=transparent)
+
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=iam-hassan&hide_border=true&area=true&theme=github-compact)
+
+</div>
+
+## Let's connect
+
+I'm currently **open to opportunities** — full-time roles, contract work, and collaborations on AI-powered products.
+
+- 🌐 Portfolio: [hassancreates.vercel.app](https://hassancreates.vercel.app/)
+- ✉️ Email: [hassan.uozair2022@gmail.com](mailto:hassan.uozair2022@gmail.com)
+- 💼 GitHub: [@iam-hassan](https://github.com/iam-hassan)
+- 📍 Location: Lahore, Pakistan
+
+<div align="center">
+
+**Thanks for stopping by — feel free to explore the pinned projects or the [curated toolkit](https://github.com/iam-hassan/iam-hassan/blob/main/CURATED.md).**
+
+</div>
